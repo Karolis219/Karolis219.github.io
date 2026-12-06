@@ -1,0 +1,218 @@
+/* 2. Šriftai, antraštės ir pastraipos */
+
+:root {
+    --default-font: "Verdana", sans-serif;
+    --heading-font: "Georgia", serif;
+    --nav-font: "Verdana", sans-serif;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    color: #334155;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Georgia, serif;
+    color: #1e3a5f;
+    font-weight: 700;
+}
+
+h1 { font-size: 44px; }
+h2 { font-size: 34px; }
+h3 { font-size: 28px; }
+h4 { font-size: 23px; }
+h5 { font-size: 19px; }
+h6 { font-size: 16px; }
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #475569;
+    margin-bottom: 18px;
+}
+
+/* 3. Mygtukai ir nuorodos */
+
+button, .btn, button[type="submit"] {
+    background-color: #1e3a5f;
+    color: white;
+    border: 2px solid #1e3a5f;
+    border-radius: 8px;
+    padding: 12px 24px;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover, button[type="submit"]:hover {
+    background-color: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+button:active, .btn:active, button[type="submit"]:active {
+    background-color: #172554;
+    transform: scale(0.95);
+}
+
+a {
+    color: #2563eb;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #1e3a5f;
+    text-decoration: underline;
+}
+
+/* 4. Elementų išdėstymas ir turinio blokai */
+
+#about, #resume, #portfolio {
+    padding: 80px 25px;
+    margin-bottom: 30px;
+}
+
+#about .content {
+    background-color: #f1f5f9;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+#resume .resume-item {
+    margin-bottom: 25px;
+    padding: 20px 25px;
+    background-color: #f1f5f9;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+#portfolio .portfolio-item {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+/* 5. Papildomi komponentai */
+
+/* Navigacijos juosta */
+
+.navmenu a {
+    background-color: #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 3px 8px #00000015;
+}
+
+.navmenu a:hover,
+.navmenu .active {
+    background-color: #1e3a5f;
+    color: white;
+}
+
+/* Progreso juostos */
+
+.skills .progress-bar-wrap {
+    background-color: #dbeafe;
+    border-radius: 10px;
+    height: 14px;
+    overflow: hidden;
+}
+
+.skills .progress-bar {
+    background-color: #2563eb;
+    border-radius: 10px;
+    height: 14px;
+    box-shadow: 0 2px 6px #00000030;
+}
+
+/* Papildoma užduotis – sąrašai */
+
+/* Numeruotas sąrašas */
+
+main ol {
+    list-style: none;
+    counter-reset: item;
+    padding-left: 20px;
+}
+
+main ol > li {
+    counter-increment: item;
+    margin-bottom: 12px;
+}
+
+main ol > li::before {
+    content: counter(item) ". ";
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Nenumeruotas sąrašas */
+
+main ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+main ul > li {
+    margin-bottom: 10px;
+}
+
+main ul > li::before {
+    content: "◆ ";
+    color: #2563eb;
+}
+
+/* Įdėtinis sąrašas */
+
+main ul ul,
+main ol ul,
+main ul ol,
+main ol ol {
+    background-color: #e2e8f0;
+    border-left: 3px solid #2563eb;
+    border-radius: 6px;
+    padding: 15px 25px;
+    margin-top: 10px;
+}
+
+main ul ul > li::before,
+main ol ul > li::before {
+    content: "→ ";
+    color: #475569;
+}
+
+/* Papildoma užduotis – lentelė */
+
+main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+main table th {
+    background-color: #1e3a5f;
+    color: white;
+    font-weight: bold;
+}
+
+main table th,
+main table td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+}
+
+main table tbody tr:nth-child(even) {
+    background-color: #e2e8f0;
+}
+
+main table tbody tr:hover td {
+    background-color: #bfdbfe !important;
+}
