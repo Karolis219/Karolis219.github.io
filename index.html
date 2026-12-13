@@ -358,7 +358,65 @@
     </div>
 
   </div>
+<!-- 11 laboratorinis darbas – kontaktų forma -->
 
+<div class="container mt-5">
+  <h3>Kontaktų forma</h3>
+
+  <form id="contactForm" novalidate>
+
+    <div class="mb-3">
+      <label for="firstName">Vardas</label>
+      <input type="text" id="firstName" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="lastName">Pavardė</label>
+      <input type="text" id="lastName" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="email">El. paštas</label>
+      <input type="email" id="email" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="phone">Telefono numeris</label>
+      <input type="tel" id="phone" class="form-control"
+             placeholder="+370 6xx xxxxx" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="address">Adresas</label>
+      <input type="text" id="address" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="rating1">Kaip vertinate svetainės dizainą (1–10)?</label>
+      <input type="number" id="rating1" class="form-control"
+             min="1" max="10" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="rating2">Kaip vertinate svetainės patogumą (1–10)?</label>
+      <input type="number" id="rating2" class="form-control"
+             min="1" max="10" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="rating3">Kaip vertinate svetainės turinį (1–10)?</label>
+      <input type="number" id="rating3" class="form-control"
+             min="1" max="10" required>
+    </div>
+
+    <button type="submit" id="submitBtn" disabled>Siųsti</button>
+    <button type="button" id="clearBtn">Išvalyti</button>
+
+  </form>
+
+  <div id="formResults" class="mt-4"></div>
+
+</div>
 </section><!-- /Contact Section -->
 
   </main>
@@ -402,7 +460,9 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 
 </html>
+
