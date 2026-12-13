@@ -1,4 +1,24 @@
 /* 2. Šriftai, antraštės ir pastraipos */
+@keyframes loadingSpin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+#services .section-title::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 40px;
+    border: 5px solid #cbd5e1;
+    border-top-color: #2563eb;
+    border-radius: 50%;
+    margin: 20px auto 0;
+    animation: loadingSpin 1s linear infinite;
+}
 
 :root {
     --default-font: "Verdana", sans-serif;
@@ -215,4 +235,146 @@ main table tbody tr:nth-child(even) {
 
 main table tbody tr:hover td {
     background-color: #bfdbfe !important;
+}
+
+/* 10 laboratorinis darbas */
+
+/* 1. Socialinių tinklų ikonėlių animacija */
+
+@keyframes socialBounce {
+    0% {
+        transform: translateY(0);
+        color: #1e3a5f;
+    }
+    30% {
+        transform: translateY(-10px);
+        color: #2563eb;
+    }
+    60% {
+        transform: translateY(3px);
+        color: #60a5fa;
+    }
+    100% {
+        transform: translateY(0);
+        color: #1e3a5f;
+    }
+}
+
+#hero .social-links a {
+    display: inline-block;
+    animation: socialBounce 2s infinite;
+}
+
+/* 2. Paveikslėlio pulsavimo animacija */
+
+@keyframes imagePulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.04);
+    }
+}
+
+#about img {
+    animation: imagePulse 3s ease-in-out infinite;
+}
+
+/* 4. Animuoti antraščių dekoratyviniai elementai */
+
+@keyframes titleDecoration {
+    0%, 100% {
+        transform: scaleX(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scaleX(0.5);
+        opacity: 0.5;
+    }
+}
+
+.section-title h2::before,
+.section-title h2::after {
+    content: "";
+    display: block;
+    position: static;
+    width: 60px;
+    height: 4px;
+    background: #2563eb;
+    border-radius: 5px;
+    margin: 12px auto;
+    animation: titleDecoration 2s ease-in-out infinite;
+}
+
+.section-title h2::after {
+    animation-delay: 1s;
+}
+
+/* Papildoma užduotis – animuotas gradientinis fonas */
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+#services {
+    background: linear-gradient(120deg, #dbeafe, #93c5fd, #f1f5f9);
+    background-size: 300% 300%;
+    animation: gradientMove 6s ease infinite;
+}
+
+/* Papildoma užduotis – animuotos CSS figūros */
+
+@keyframes circleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes squareRotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+#about {
+    position: relative;
+}
+
+#about::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 10%;
+    width: 40px;
+    height: 40px;
+    background: #60a5fa;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: circleFloat 3s ease-in-out infinite;
+}
+
+#about::after {
+    content: "";
+    position: absolute;
+    top: 20px;
+    right: 10%;
+    width: 40px;
+    height: 40px;
+    background: #2563eb;
+    pointer-events: none;
+    animation: squareRotate 5s linear infinite;
 }
